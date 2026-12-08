@@ -30,7 +30,7 @@ Git es un sistema de control de versiones: guarda el historial de cambios de tus
 - Abre el navegador y entra a <https://git-scm.com/download/win>.
 - Descarga el instalador **Git for Windows/x64 Setup**.
 
-![Página de descarga de Git](../img/01-git-01-descarga.png)
+<img src="../img/01-git-01-descarga.png" alt="Página de descarga de Git" width="500">
 
 ---
 <br>
@@ -48,11 +48,11 @@ El instalador tiene varias pantallas. En casi todas basta con dejar la opción p
 
 <br>
 
-![Pantalla de selección de editor](../img/01-git-02-editor.png)
+<img src="../img/01-git-02-editor.png" alt="Pantalla de selección de editor" width="500">
 
 <br>
 
-![Pantalla de nombre de rama inicial](../img/01-git-03-rama-main.png)
+<img src="../img/01-git-03-rama-main.png" alt="Pantalla de nombre de rama inicial" width="500">
 
 En el resto de las pantallas (ruta de instalación, componentes, PATH, SSH, HTTPS, finales de línea, terminal, `git pull`, administrador de credenciales y opciones extra) deja lo que viene marcado y continúa con `Next`.
 
@@ -76,7 +76,7 @@ Al final haz clic en **Install** y, cuando termine, en **Finish**.
   git version 2.xx.x.windows.1
   ```
 
-![Verificación en PowerShell](../img/01-git-04-verificacion.png)
+<img src="../img/01-git-03-rama-main.png" alt="Verificación en PowerShell" width="300">
 
 🔴	Si aparece un mensaje como *"El término 'git' no se reconoce como nombre de un cmdlet…"*, revisa la sección [Problemas comunes](#problemas-comunes).
 
