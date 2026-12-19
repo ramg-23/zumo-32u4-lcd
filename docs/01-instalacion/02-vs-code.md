@@ -18,7 +18,7 @@ Visual Studio Code (VS Code) es un editor de código gratuito. En este proyecto 
 | Requisito | Obligatorio | Notas |
 |---|---|---|
 | Computador con Windows 10 u 11 | Sí | Vas a usar PowerShell, que ya viene instalado en Windows. |
-| Git instalado y configurado | Sí | Sigue primero la guía [Instalar Git en Windows](01-instalacion/01-git.md). |
+| Git instalado y configurado | Sí | Sigue primero la guía [Instalar Git en Windows](01-git.md). |
 | Conexión a internet | Sí | Para descargar el instalador y, más adelante, las extensiones. |
 | Permisos de administrador | No | El instalador recomendado (*User Installer*) se instala solo para tu usuario y no los requiere. |
 | Cuenta en GitHub | No | No se necesita para instalar ni para usar VS Code. |
