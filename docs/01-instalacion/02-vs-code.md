@@ -98,7 +98,7 @@ Si tu Windows está en español, es posible que aparezca un aviso en la esquina 
    code --version
    ```
  
-3. Vas bien si aparecen tres líneas: el número de versión, un código largo y la arquitectura, como en el siguiente ejemplo y en la **Figura 4**.
+- Vas bien si aparecen tres líneas: el número de versión, un código largo y la arquitectura, como en el siguiente ejemplo y en la **Figura 4**.
  
    ```text
    1.xx.x
