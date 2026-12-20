@@ -125,7 +125,7 @@ Si tu Windows está en español, es posible que aparezca un aviso en la esquina 
 2. Vas bien si aparecen los botones **Open Folder** y **Clone Repository**, como en la Figura 5.
  
 <p align="center">
-  <b>Figura 5.</b> <i>Panel Source Control con Git detectado</i><br>
+  <b>Figura 5.</b> <i>Panel Source Control con Git detectado.</i><br>
   <img src="../img/02-vscode-05-source-control.png" alt="Panel Source Control de VS Code con los botones Open Folder y Clone Repository" width="500"><br>
   <sub><i>Nota.</i> Captura de pantalla de Visual Studio Code.</sub>
 </p>
@@ -134,7 +134,7 @@ Si tu Windows está en español, es posible que aparezca un aviso en la esquina 
  
 ### 5.2 Usar VS Code como editor de Git
  
-En la guía de Git elegimos el Bloc de notas como editor, porque VS Code aún no estaba instalado. Ahora lo cambiamos a VS Code.
+En la guía de Git ([Instalar Git en Windows](01-git.md)) elegimos el Bloc de notas como editor, porque VS Code aún no estaba instalado. Ahora lo cambiamos a VS Code.
  
 1. En PowerShell, escribe:
  
