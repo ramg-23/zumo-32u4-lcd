@@ -126,7 +126,7 @@ Si tu Windows está en español, es posible que aparezca un aviso en la esquina 
  
 <p align="center">
   <b>Figura 5.</b> <i>Panel Source Control con Git detectado.</i><br>
-  <img src="../img/02-vscode-05-source-control.png" alt="Panel Source Control de VS Code con los botones Open Folder y Clone Repository" width="500"><br>
+  <img src="../img/02-vs-code-05-source-control.png" alt="Panel Source Control de VS Code con los botones Open Folder y Clone Repository" width="500"><br>
   <sub><i>Nota.</i> Captura de pantalla de Visual Studio Code.</sub>
 </p>
  
