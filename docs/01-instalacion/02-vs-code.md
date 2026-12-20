@@ -121,8 +121,8 @@ Si tu Windows está en español, es posible que aparezca un aviso en la esquina 
  
 ### 5.1 Comprobar que VS Code detecta Git
  
-1. En VS Code, haz clic en el ícono **Source Control** de la barra lateral izquierda, o presiona <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>.
-2. Vas bien si aparecen los botones **Open Folder** y **Clone Repository**, como en la Figura 5.
+- En VS Code, haz clic en el ícono **Source Control** de la barra lateral izquierda, o presiona <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>.
+- Vas bien si aparecen los botones **Open Folder** y **Clone Repository**, como en la Figura 5.
  
 <p align="center">
   <b>Figura 5.</b> <i>Panel Source Control con Git detectado.</i><br>
@@ -136,19 +136,19 @@ Si tu Windows está en español, es posible que aparezca un aviso en la esquina 
  
 En la guía de Git ([Instalar Git en Windows](01-git.md)) elegimos el Bloc de notas como editor, porque VS Code aún no estaba instalado. Ahora lo cambiamos a VS Code.
  
-1. En PowerShell, escribe:
+- En PowerShell, escribe:
  
    ```powershell
    git config --global core.editor "code --wait"
    ```
  
-2. Para comprobar el cambio, escribe:
+- Para comprobar el cambio, escribe:
  
    ```powershell
    git config --global core.editor
    ```
  
-3. Vas bien si aparece:
+- Vas bien si aparece:
  
    ```text
    code --wait
